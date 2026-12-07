@@ -10,6 +10,10 @@ import { AssistantProvider } from "./providers/AssistantProvider.js";
 import { AuthProvider } from "./providers/AuthProvider.js";
 import { ThemeProvider } from "./providers/ThemeProvider.js";
 import "./index.css";
+import { startScriptGuard } from "./security/scriptGuard.js";
+
+// Tripwire for injected third-party scripts (see security/scriptGuard.ts).
+startScriptGuard();
 
 const rootElement = document.getElementById("root");
 if (!rootElement) {

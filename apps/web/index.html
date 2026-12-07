@@ -6,21 +6,7 @@
     <meta name="theme-color" content="#00c8e8" />
     <title>CodeApt</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
-    <script>
-      // No-flash theme: apply the resolved theme class before first paint.
-      (function () {
-        try {
-          var p = localStorage.getItem("codeapt.theme");
-          var dark =
-            p === "dark" ||
-            ((p === "system" || !p) &&
-              window.matchMedia("(prefers-color-scheme: dark)").matches);
-          document.documentElement.classList.add(dark ? "dark" : "light");
-        } catch (e) {
-          document.documentElement.classList.add("dark");
-        }
-      })();
-    </script>
+    <script src="/theme-init.js"></script>
   </head>
   <body>
     <div id="root"></div>
