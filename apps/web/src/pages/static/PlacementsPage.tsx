@@ -18,11 +18,92 @@ interface SuccessStory {
   subtext: string;
 }
 
-// TODO: populate with real placement stats (do NOT invent company names/counts).
-const successStories: SuccessStory[] = [];
+const successStories: SuccessStory[] = [
+  {
+    company: "Infosys",
+    count: "201",
+    subtext: "Selections from a Single College",
+    college: "Malla Reddy Engg. College for Women (MRECW)",
+  },
+  {
+    company: "Accenture",
+    count: "196",
+    subtext: "Selections from a Single College",
+    college: "ACE Engineering College",
+  },
+  {
+    company: "TCS NQT",
+    count: "103",
+    subtext: "Selections from a Single College",
+    college: "SRIT, Anantapur",
+  },
+  {
+    company: "Cognizant",
+    count: "100+",
+    subtext: "Selections from a Single College",
+    college: "SRIT Anantapur",
+  },
+  {
+    company: "Infosys",
+    count: "92",
+    subtext: "Selections from a Single Group",
+    college: "KITS Group, Guntur",
+  },
+  {
+    company: "Cognizant (CTS)",
+    count: "85",
+    subtext: "Selections from a Single College",
+    college: "ACE Engineering College (ACEEC)",
+  },
+  {
+    company: "HCL",
+    count: "50",
+    subtext: "Special Recruitment Drive",
+    college: "KITS Guntur",
+  },
+  {
+    company: "Cognizant (CTS)",
+    count: "50+",
+    subtext: "Selections from a Single College",
+    college: "KITS Guntur",
+  },
+  {
+    company: "TCS NQT",
+    count: "50+",
+    subtext: "Selections from a Single College",
+    college: "ACE Engineering College",
+  },
+];
 
-// TODO: populate with real partner college names.
-const partners: string[] = [];
+const partners: string[] = [
+  "ACEEC, Ghatkesar",
+  "AITS, Kadapa",
+  "AITS, Tirupati",
+  "AVNIET, Hyderabad",
+  "IARE, Hyderabad",
+  "KGRCET, Hyderabad",
+  "KIET Women, Kakinada",
+  "KIET, Kakinada",
+  "KITS Akshar, Guntur",
+  "KITS, Guntur",
+  "KITS, Huzurabad",
+  "KITS, Warangal",
+  "KPRIT, Hyderabad",
+  "MEC, Guntur",
+  "MLRITM, Hyderabad",
+  "MRECW, Hyderabad",
+  "NEC, Narasaraopet",
+  "PBR VITS, Kavali",
+  "Pragati Engineering College, Kakinada",
+  "Pydah College of Engineering, Kakinada",
+  "SR University, Warangal",
+  "SRIT, Anantapur",
+  "SVCE, Tirupati",
+  "Sreedevi Women's Engg. College",
+  "Sreerama Engg. College, Tirupati",
+  "Swaranandra Engg. College",
+  "Vemu IT, Pakala",
+];
 
 export function PlacementsPage() {
   return (
@@ -63,6 +144,21 @@ export function PlacementsPage() {
                 <p className="mt-2 text-sm text-ink-muted">{story.subtext}</p>
               </div>
             ))}
+            <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/10 via-surface-raised to-surface-base p-10 text-center shadow-sm sm:col-span-2 sm:p-12 lg:col-span-3">
+              <p className="font-mono text-xs font-semibold uppercase tracking-widest text-primary">
+                Cumulative Impact
+              </p>
+              <p className="mt-3 font-mono text-5xl font-extrabold tracking-tight text-primary sm:text-6xl">
+                1000+
+              </p>
+              <h3 className="mt-3 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+                Selections in IT from Various Colleges
+              </h3>
+              <p className="mx-auto mt-2 max-w-xl text-sm text-ink-secondary sm:text-base">
+                Across service-based and product-based drives, empowering
+                students from partner campuses to launch their tech careers.
+              </p>
+            </div>
           </div>
         ) : (
           <EmptyState
